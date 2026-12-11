@@ -98,8 +98,8 @@ class KhaledZaki:
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=KhaledZaki1919&show_icons=true&theme=radical&bg_color=0d1117&title_color=a855f7&icon_color=a855f7&text_color=c9d1d9&hide_border=true&include_all_commits=true&count_private=true" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=KhaledZaki1919&layout=compact&theme=radical&bg_color=0d1117&title_color=a855f7&text_color=c9d1d9&hide_border=true" />
+<img height="170" src="./profile-summary-card-output/github_dark/3-stats.svg" />
+<img height="170" src="./profile-summary-card-output/github_dark/2-most-commit-language.svg" />
 
 <br/>
 
