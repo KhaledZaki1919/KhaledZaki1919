@@ -21,7 +21,7 @@
 
 ```python
 class KhaledZaki:
-    roles     = ["Flutter Developer", "iOS Developer (SwiftUI)", "Web Builder"]
+    roles     = ["Flutter Developer", "iOS Developer (SwiftUI)", "Web Developer"]
     languages = ["Dart", "Swift", "Kotlin", "TypeScript", "JavaScript", "C++", "C#", "Python"]
     stack     = ["Flutter", "SwiftUI", "WidgetKit", "Cloudflare Workers", "GitHub Actions"]
     location  = "Egypt 🇪🇬"
@@ -132,6 +132,56 @@ Notes app in Flutter with local storage in SQLite (sqflite): add, edit, favourit
 <img src="https://img.shields.io/badge/Flutter-0d1117?style=flat-square&logo=flutter&logoColor=02569B" />
 <img src="https://img.shields.io/badge/Dart-0d1117?style=flat-square&logo=dart&logoColor=0175C2" />
 <img src="https://img.shields.io/badge/SQLite-0d1117?style=flat-square&logo=sqlite&logoColor=003B57" />
+
+</td>
+</tr>
+</table>
+
+---
+
+## 🌐 Websites I Built
+
+<table>
+<tr>
+<td width="33%" valign="top" align="center">
+
+<a href="https://plotwisteg.com/"><img src="./assets/sites/plotwist.png" width="100%" /></a>
+
+### [Plotwist](https://plotwisteg.com/)
+Creative marketing agency in Cairo. Bold dark design, scroll animations, Arabic & English.
+
+<img src="https://img.shields.io/badge/Next.js-0d1117?style=flat-square&logo=nextdotjs&logoColor=white" />
+<img src="https://img.shields.io/badge/React-0d1117?style=flat-square&logo=react&logoColor=61DAFB" />
+<img src="https://img.shields.io/badge/Tailwind-0d1117?style=flat-square&logo=tailwindcss&logoColor=06B6D4" />
+<br/>
+<a href="https://plotwisteg.com/"><img src="https://img.shields.io/badge/VISIT-plotwisteg.com-a855f7?style=flat-square&logo=googlechrome&logoColor=white" /></a>
+
+</td>
+<td width="33%" valign="top" align="center">
+
+<a href="https://xestatedevelopments.com/"><img src="./assets/sites/xestate.png" width="100%" /></a>
+
+### [X Estate Developments](https://xestatedevelopments.com/)
+Real estate developer in New Cairo: commercial, administrative and medical projects. 3D hero, full-page sections and project showcases.
+
+<img src="https://img.shields.io/badge/WordPress-0d1117?style=flat-square&logo=wordpress&logoColor=21759B" />
+<img src="https://img.shields.io/badge/Elementor-0d1117?style=flat-square&logo=elementor&logoColor=92003B" />
+<img src="https://img.shields.io/badge/GSAP-0d1117?style=flat-square&logo=greensock&logoColor=88CE02" />
+<br/>
+<a href="https://xestatedevelopments.com/"><img src="https://img.shields.io/badge/VISIT-xestatedevelopments.com-a855f7?style=flat-square&logo=googlechrome&logoColor=white" /></a>
+
+</td>
+<td width="33%" valign="top" align="center">
+
+<a href="https://contrastdevelopments.com/"><img src="./assets/sites/contrast.png" width="100%" /></a>
+
+### [Contrast Developments](https://contrastdevelopments.com/)
+Real estate developer site with a video hero, project gallery, "Track Your Project" for clients, jobs page, Arabic & English.
+
+<img src="https://img.shields.io/badge/WordPress-0d1117?style=flat-square&logo=wordpress&logoColor=21759B" />
+<img src="https://img.shields.io/badge/Elementor-0d1117?style=flat-square&logo=elementor&logoColor=92003B" />
+<br/>
+<a href="https://contrastdevelopments.com/"><img src="https://img.shields.io/badge/VISIT-contrastdevelopments.com-a855f7?style=flat-square&logo=googlechrome&logoColor=white" /></a>
 
 </td>
 </tr>
